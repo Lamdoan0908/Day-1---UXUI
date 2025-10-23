@@ -1,0 +1,114 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: #fce4ec;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 240px;
+      background: #e91e63;
+      color: white;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      border-top-right-radius: 20px;
+      border-bottom-right-radius: 20px;
+      box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+    }
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+    .sidebar p {
+      text-align: center;
+      margin-bottom: auto;
+      font-size: 15px;
+    }
+    .sidebar button {
+      background: rgba(255,255,255,0.3);
+      border: none;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      margin-top: auto;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .sidebar button:hover {
+      background: rgba(255,255,255,0.5);
+    }
+
+    /* Main content */
+    .main {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    h2 { color: #c2185b; }
+
+    .add-form input {
+      padding: 8px;
+      border: 1px solid #f8bbd0;
+      border-radius: 6px;
+      margin-right: 5px;
+      background: #fff0f6;
+    }
+    .add-form input:focus {
+      outline: none;
+      border-color: #e91e63;
+      box-shadow: 0 0 4px #f06292;
+    }
+    .add-form button {
+      background: #f06292;
+      border: none;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .add-form button:hover {
+      background: #e91e63;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      margin-top: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #f8bbd0;
+      text-align: center;
+    }
+    th {
+      background: #f06292;
+      color: white;
+      font-weight: 600;
+    }
+    td[contenteditable="true"] {
+      background: #fffafc;
+    }
+    .action-btn {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .save { color: #e91e63; }
+    .delete { color: #d81b60; }

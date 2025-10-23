@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng điều khiển quản trị</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>🌸 ADMIN</h2>
+    <p>Quản lý người dùng</p>
+    <button id="logoutBtn">Đăng xuất</button>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h2>Danh sách người dùng</h2>
+      <form class="add-form" onsubmit="return false;">
+        <input type="text" id="name" placeholder="Họ tên">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="role" placeholder="Vai trò">
+        <button id="addBtn">+ Thêm</button>
+      </form>
+    </div>
+
+    <table id="userTable">
+      <thead>
+        <tr>
+          <th>Họ tên</th>
+          <th>Email</th>
+          <th>Vai trò</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="admin.js"> </script>
+</body>
+</html>
